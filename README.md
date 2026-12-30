@@ -134,12 +134,11 @@ Get the latest Windows release from the [Releases page](https://github.com/ashut
 
 | Package | File Name | Best For |
 | :--- | :--- | :--- |
-| **Installer (Recommended)** | `NetPulse Monitor Setup 1.0.0.exe` | Standard Windows install with Start Menu &amp; Desktop shortcuts and custom install folder |
-| **Portable** | `NetPulse Monitor 1.0.0.exe` | Running directly from any folder or USB drive without installation |
+| **Installer (Recommended)** | `NetPulse.Monitor.Setup.1.0.0.exe` | Standard Windows install with Start Menu &amp; Desktop shortcuts and custom install folder |
 
 ### Quick Install Steps
 1. Open the [**Latest Release**](https://github.com/ashutosh26l/netpulse-monitor/releases/latest) page.
-2. Under **Assets**, download `NetPulse Monitor Setup 1.0.0.exe` (or the portable `.exe`).
+2. Under **Assets**, download `NetPulse.Monitor.Setup.1.0.0.exe`.
 3. Run the downloaded file and launch **NetPulse Monitor**.
 
 <details>
